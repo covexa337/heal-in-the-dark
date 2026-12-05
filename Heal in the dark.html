@@ -1,0 +1,71 @@
+		
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1">
+
+  <title>My Demo Login</title>
+
+  <style>
+    body {
+      background: #edf2f7;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .login-box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      width: 280px;
+      text-align: center;
+    }
+
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background: #1769aa;
+      color: white;
+      border: none;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-box">
+
+    <h2>Practice Login</h2>
+
+    <p>Cybersecurity training demonstration</p>
+
+    <form onsubmit="
+      event.preventDefault();
+      alert('Demo only. No information collected.');
+    ">
+
+      <input type="text"
+        placeholder="Demo username">
+
+      <input type="password"
+        placeholder="Demo password">
+
+      <button type="submit">
+        Test Login
+      </button>
+
+    </form>
+
+  </div>
+</body>
+</html>
